@@ -1,0 +1,17 @@
+.venv
+venv
+env
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.git
+.gitignore
+.env
+artifacts
+mlruns
+reports/generated
+.DS_Store
+# Repository-only content; not required in the runtime image
+.gitignore
+docs

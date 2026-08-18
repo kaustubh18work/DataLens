@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datalens-ai"
+version = "0.1.0"
+description = "Autonomous AI-powered data analytics and data science platform"
+requires-python = ">=3.12"
+dependencies = [
+  "streamlit>=1.40",
+  "pandas>=2.2",
+  "tabulate>=0.9",
+  "polars>=1.0",
+  "numpy>=2.0",
+  "pyarrow>=17.0",
+  "duckdb>=1.0",
+  "openpyxl>=3.1",
+  "PyMuPDF>=1.24",
+  "pdfplumber>=0.11",
+  "scipy>=1.14",
+  "statsmodels>=0.14",
+  "scikit-learn>=1.5",
+  "xgboost>=2.1",
+  "lightgbm>=4.5",
+  "plotly>=5.24",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+  "shap>=0.46",
+  "mlflow>=2.17",
+  "openai>=1.0",
+  "pydantic>=2.9",
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "python-multipart>=0.0.9",
+  "python-dotenv>=1.0",
+  "joblib>=1.4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=5.0",
+  "ruff>=0.7",
+  "mypy>=1.13",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+exclude = [
+    ".git",
+    ".venv",
+    "__pycache__",
+    ".pytest_cache",
+]
+
+[tool.ruff.lint]
+ignore = ["E402"]
