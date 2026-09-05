@@ -1215,7 +1215,7 @@ DataLens AI demonstrates an end-to-end combination of:
 
 **Data Science · Machine Learning · AI · Analytics Engineering · Decision Intelligence**
 
-- GitHub: [github.com/kaustubh18work/DataLens](https://github.com/kaustubh18work/DataLens)
+- GitHub: [github.com/Kauatubh-Suryawanshi](https://github.com/Kauatubh-Suryawanshi)
 - LinkedIn: [linkedin.com/in/kaustubh-suryawanshi18](https://linkedin.com/in/kaustubh-suryawanshi18)
 - Email: `kaustubh18.work@gmail.com`
 
