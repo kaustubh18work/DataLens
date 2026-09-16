@@ -7,7 +7,7 @@
 **Upload → Profile → Validate → Analyze → Model → Explain → Decide → Report → Export**
 
 <p>
-  <a href="https://github.com/kaustubh18work/DataLens">
+  <a href="https://github.com/Kaustubh-Suryawanshi19/DataLens">
     <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
   </a>
   <a href="https://da-b8fcff1a967d48e3937817ca912c6165.ecs.ap-south-1.on.aws/">
@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge" alt="MIT License">
 </p>
 
-**[🚀 Open Live Application](https://da-b8fcff1a967d48e3937817ca912c6165.ecs.ap-south-1.on.aws/) · [💻 GitHub Repository](https://github.com/kaustubh18work/DataLens)**
+**[🚀 Open Live Application](https://da-b8fcff1a967d48e3937817ca912c6165.ecs.ap-south-1.on.aws/) · [💻 GitHub Repository](https://github.com/Kaustubh-Suryawanshi19/DataLens)**
 
 </div>
 
@@ -96,7 +96,7 @@ The application is deployed as a live containerized workload on **AWS ECS/Fargat
 | Resource | Link |
 |---|---|
 | 🌐 Live DataLens AI | [Open Application](https://da-b8fcff1a967d48e3937817ca912c6165.ecs.ap-south-1.on.aws/) |
-| 💻 GitHub | [kaustubh18work/DataLens](https://github.com/kaustubh18work/DataLens) |
+| 💻 GitHub | [Kaustubh-Suryawanshi19/DataLens](https://github.com/Kaustubh-Suryawanshi19/DataLens) |
 | 👤 LinkedIn | [Kaustubh Suryawanshi](https://linkedin.com/in/kaustubh-suryawanshi18) |
 
 > The live URL is the deployed application endpoint. The screenshots below are captured from the working DataLens AI application.
@@ -137,7 +137,7 @@ docs/screenshots/
 The Executive Overview provides a high-level business view of the active dataset, including KPI summaries, performance trends, data-quality context and a concise analytical starting point for decision-making.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/01-overview.png" alt="DataLens AI — Overview" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/01-overview.png" alt="DataLens AI — Overview" width="100%">
 </p>
 
 ---
@@ -147,7 +147,7 @@ The Executive Overview provides a high-level business view of the active dataset
 The Data Upload workspace is the entry point for business data. It presents the uploaded dataset, source information, row and column counts, quality assessment and detected column intelligence before downstream analysis begins.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/02-upload.png" alt="DataLens AI — Data Upload" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/02-upload.png" alt="DataLens AI — Data Upload" width="100%">
 </p>
 
 ---
@@ -157,7 +157,7 @@ The Data Upload workspace is the entry point for business data. It presents the 
 The Visual Analytics workspace turns the active dataset into business-oriented visual analysis, supporting trend exploration and interactive analytical views.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/03-visualization.png" alt="DataLens AI — Visual Analytics" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/03-visualization.png" alt="DataLens AI — Visual Analytics" width="100%">
 </p>
 
 ---
@@ -167,7 +167,7 @@ The Visual Analytics workspace turns the active dataset into business-oriented v
 The Statistics Lab provides statistical evidence for business analysis, including descriptive summaries and analytical measures across key numeric fields.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/04-statistics.png" alt="DataLens AI — Statistics Lab" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/04-statistics.png" alt="DataLens AI — Statistics Lab" width="100%">
 </p>
 
 ---
@@ -177,7 +177,7 @@ The Statistics Lab provides statistical evidence for business analysis, includin
 The Insights & Root Cause workspace identifies the strongest contributors to a selected business measure and presents ranked supporting evidence to help explain performance.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/05-insights-root-cause.png" alt="DataLens AI — Insights and Root Cause" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/05-insights-root-cause.png" alt="DataLens AI — Insights and Root Cause" width="100%">
 </p>
 
 ---
@@ -196,7 +196,7 @@ The Machine Learning Lab inspects dataset characteristics and recommends suitabl
 - **Text Analytics**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/06-machine-learning-lab.png" alt="DataLens AI — Machine Learning Lab" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/06-machine-learning-lab.png" alt="DataLens AI — Machine Learning Lab" width="100%">
 </p>
 
 ---
@@ -206,7 +206,7 @@ The Machine Learning Lab inspects dataset characteristics and recommends suitabl
 The forecasting workflow presents historical actuals, future forecast values, forecast horizons, uncertainty bounds and the forecast output table, providing a business-facing view of expected future performance.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/07-forecast-result.png" alt="DataLens AI — Forecast Result" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/07-forecast-result.png" alt="DataLens AI — Forecast Result" width="100%">
 </p>
 
 ---
@@ -216,7 +216,7 @@ The forecasting workflow presents historical actuals, future forecast values, fo
 The AI Data Analyst accepts natural-language business questions and combines deterministic analytical evidence with AI-assisted explanation, confidence and visual supporting analysis.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/08-ai-data-analyst.png" alt="DataLens AI — AI Data Analyst" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/08-ai-data-analyst.png" alt="DataLens AI — AI Data Analyst" width="100%">
 </p>
 
 ---
@@ -226,7 +226,7 @@ The AI Data Analyst accepts natural-language business questions and combines det
 The Governance workspace provides governance signals including quality score, PII indicators, identifiers, risk review, privacy checks and dataset catalog information before data is used for wider analytics or modeling.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/09-data-governance.png" alt="DataLens AI — Data Governance" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/09-data-governance.png" alt="DataLens AI — Data Governance" width="100%">
 </p>
 
 ---
@@ -236,7 +236,7 @@ The Governance workspace provides governance signals including quality score, PI
 The What-If workspace evaluates controlled business assumptions by comparing a baseline with a scenario while preserving the original analytical dataset.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/10-what-if-scenarios.png" alt="DataLens AI — What-If Scenarios" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/10-what-if-scenarios.png" alt="DataLens AI — What-If Scenarios" width="100%">
 </p>
 
 ---
@@ -246,7 +246,7 @@ The What-If workspace evaluates controlled business assumptions by comparing a b
 The Professional Reports workspace creates a structured analytical report from the same deterministic outputs used throughout DataLens AI, including dataset information, quality findings, KPI summaries, key findings and governance context.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/11-professional-reports.png" alt="DataLens AI — Professional Reports" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/11-professional-reports.png" alt="DataLens AI — Professional Reports" width="100%">
 </p>
 
 ---
@@ -256,7 +256,7 @@ The Professional Reports workspace creates a structured analytical report from t
 The Export Center turns the analytical dataset into reusable business artifacts, including an Excel workbook, Power BI-ready package and cleaned analytical CSV for downstream reporting workflows.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kaustubh18work/DataLens/main/docs/screenshots/12-export-center.png" alt="DataLens AI — Export Center" width="100%">
+  <img src="https://raw.githubusercontent.com/Kaustubh-Suryawanshi19/DataLens/main/docs/screenshots/12-export-center.png" alt="DataLens AI — Export Center" width="100%">
 </p>
 
 ---
@@ -1215,7 +1215,7 @@ DataLens AI demonstrates an end-to-end combination of:
 
 **Data Science · Machine Learning · AI · Analytics Engineering · Decision Intelligence**
 
-- GitHub: [github.com/Kauatubh-Suryawanshi](https://github.com/Kauatubh-Suryawanshi)
+- GitHub: [github.com/Kaustubh-Suryawanshi19](https://github.com/Kaustubh-Suryawanshi19)
 - LinkedIn: [linkedin.com/in/kaustubh-suryawanshi18](https://linkedin.com/in/kaustubh-suryawanshi18)
 - Email: `kaustubh18.work@gmail.com`
 
